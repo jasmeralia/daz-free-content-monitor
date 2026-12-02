@@ -93,6 +93,14 @@ Keep the base image's Python version compatible with the minimum Python version
 required by packages in `requirements.txt`. It runs as UID/GID 1000 to access
 the TrueNAS data directory and mode-600 `.env` bind mount.
 
+## CI and CodeQL
+
+Pull requests to `master` run lint, tests, and CodeQL scans for GitHub Actions
+and Python. The required `Analyze (actions)` and `Analyze (python)` checks are
+produced by `.github/workflows/codeql.yml`, which also runs on pushes to `master`
+and supports a manual dispatch. The advanced workflow uses `pull_request` scans
+so Dependabot PRs can satisfy the same CodeQL requirements as other PRs.
+
 ## Scraper Notes
 
 CSS selectors for the DAZ product grid are defined as constants at the top of
