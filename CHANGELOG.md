@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.63] - 2026-12-02
+
+### Fixed
+- Add advanced CodeQL scans on `master` pushes and pull requests so Dependabot
+  PRs produce the required Actions and Python checks.
+
 ## [0.1.62] - 2026-11-16
 
 ### Fixed

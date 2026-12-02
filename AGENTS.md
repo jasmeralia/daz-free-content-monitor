@@ -101,6 +101,11 @@ daz-monitor/
 ├── CLAUDE.md
 ├── docker-compose.yml
 ├── Dockerfile
+├── .github/
+│   └── workflows/
+│       ├── ci.yml           # lint, tests, and image release
+│       ├── codeql.yml       # required Actions and Python CodeQL scans
+│       └── dependabot-auto-merge.yml
 ├── docs/
 │   ├── mark_owned.md       # guide on marking items as owned
 │   └── authorize_daz.md    # human sign-in and session-file setup
@@ -303,6 +308,7 @@ See `docs/mark_owned.md` for full details.
 ## Known Risks / Mitigations
 
 | Risk | Mitigation |
+| Dependabot PRs do not run CodeQL under default setup, leaving required analysis checks absent | Keep `.github/workflows/codeql.yml` in advanced setup with `pull_request` scans and required Actions/Python checks |
 |---|---|
 | DAZ changes page structure | Scraper selectors in one file (`scraper.py`) — run `probe_selectors.py` to identify new ones |
 | DAZ challenges or blocks automated listing access | Keep 2–5s delays between pages; respect the challenge and do not disguise automation or bypass it |
