@@ -1,4 +1,4 @@
-playwright==1.65.2
+playwright==1.65.3
 tzdata==2026.6
 
 pydantic-settings>=2.16.4
