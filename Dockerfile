@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/playwright/python:v1.66.0-noble
+FROM mcr.microsoft.com/playwright/python:v1.66.1-noble
 
 ARG APP_VERSION
 
