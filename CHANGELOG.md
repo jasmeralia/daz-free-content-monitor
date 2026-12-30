@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Removed
+
+- Unused Serena project configuration (`.serena/`).
+
 ## [0.1.63] - 2026-12-02
 
 ### Fixed
